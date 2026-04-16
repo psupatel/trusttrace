@@ -19,6 +19,10 @@
   }
 }
 
+html {
+  font-size: 112.5%; /* 18px base — bumps all rem-based Tailwind text sizes one step up */
+}
+
 body {
   background: var(--background);
   color: var(--foreground);
